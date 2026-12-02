@@ -1,0 +1,38 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F7FB"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Saved Electricity Bills"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#173B67"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Your monthly electricity bill records"
+        android:textSize="14sp"
+        android:textColor="#718096"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <ListView
+        android:id="@+id/listViewBills"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="#DCE3ED"
+        android:dividerHeight="8dp"
+        android:background="#FFFFFF"
+        android:padding="8dp"
+        android:clipToPadding="false"/>
+
+</LinearLayout>
